@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KPI CST Department</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <canvas id="canvas3d"></canvas> 
+    <header>
+    <img src="https://upload.wikimedia.org/wikipedia/en/b/b2/Khulna_Polytechnic_Institute_logo.png" alt="KPI Logo" style="width:100px; height:auto;">
+    <h1>CST Department - Khulna Polytechnic Institute</h1>
+</header>
+
+
+    <nav class="button-container">
+        <button class="rgb-btn">শিক্ষক বায়োডাটা</button>
+        <button class="rgb-btn">শিক্ষার্থী বায়োডাটা</button>
+        <button class="rgb-btn">ছুটির নোটিশ</button>
+        <button class="rgb-btn">ক্লাস টেস্ট রেজাল্ট</button>
+        <button class="rgb-btn"onclick="window.open"('')>ক্লাস রুটিন</button>
+        <button class="rgb-btn">পরীক্ষার রুটিন</button>
+    </nav>
+
+    <main>
+        <section id="project-section">
+            <h2>প্রজেক্ট গ্যালারি</h2>
+            <div id="project-list"></div>
+            <button class="rgb-btn" onclick="addProject()">+ প্রজেক্ট অ্যাড করুন</button>
+        </section>
+
+        <section id="gallery-section">
+            <h2>ল্যাব ও অনুষ্ঠান গ্যালারি</h2>
+            <div class="gallery" id="imageGallery">
+                </div>
+            <input type="file" id="photoInput" style="display:none" onchange="previewImage(event)">
+            <button class="rgb-btn" onclick="document.getElementById('photoInput').click()">+ অ্যাড ফটো</button>
+        </section>
+        <section id="learning-center">
+    <h2><span class="rgb-text">Learning Center</span> (W3Schools Resources)</h2>
+    <div class="learning-grid">
+        <div class="course-card" onclick="window.open('https://www.w3schools.com/html/', '_blank')">
+            <h3>HTML</h3>
+            <p>ওয়েব স্ট্রাকচার শিখুন</p>
+        </div>
+        <div class="course-card" onclick="window.open('https://www.w3schools.com/css/', '_blank')">
+            <h3>CSS</h3>
+            <p>ডিজাইন ও স্টাইল শিখুন</p>
+        </div>
+        <div class="course-card" onclick="window.open('https://www.w3schools.com/js/', '_blank')">
+            <h3>JavaScript</h3>
+            <p>ডাইনামিক প্রোগ্রামিং শিখুন</p>
+        </div>
+        <div class="course-card" onclick="window.open('https://www.w3schools.com/python/', '_blank')">
+            <h3>Python</h3>
+            <p>মডার্ন প্রোগ্রামিং শিখুন</p>
+        </div>
+    </div>
+</section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
